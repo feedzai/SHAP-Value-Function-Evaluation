@@ -4,6 +4,7 @@ benchmark/results/
 lsyncd.conf
 lsyncd.exclude
 statistical_modelling/plots/
+statistical_modelling/plots_subgroup/
 statistical_modelling/models/
 .venv
 
